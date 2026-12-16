@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     # Core
-    "django>=5.1,<5.2",
+    "django>=5.1,<5.3",
     "djangorestframework>=3.15,<3.16",
     # Authentication (JWT)
     "djangorestframework-simplejwt>=5.4,<6.0",
